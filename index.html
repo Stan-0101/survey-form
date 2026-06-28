@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Vehicle</title>
+</head>
+<body>
+    
+    <p class="TITLE" style="display: flex; justify-content: center; align-items: center;">Vehicles of DLSUD Students </p>
+
+    <div class="sheet">
+        <form method="post" action="https://script.google.com/macros/s/AKfycby2foTopivAb2haR5FJlJd78eGWlVK9uRMivYFMNescd34DwGS9UrMHn66W9-XeH1eAOg/exec">
+            <label for="Fname">First Name:</label>
+            <input type="text" id="Fname" name="Fname" required><br><br>
+            
+            <label for="Lname">Last Name:</label>
+            <input type="text" id="Lname" name="Lname" required><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required><br><br>
+            
+            <label for="age">Gender:</label>
+            <input type="radio" id="male" name="gender" value="male">
+            <label for="male">Male</label>
+            <input type="radio" id="female" name="gender" value="female">
+            <label for="female">Female</label><br><br>
+
+            <label for="ageGroup">Age Group:</label>
+            <select id="ageGroup" name="ageGroup">
+                <option value="18-19">18-19</option>
+                <option value="20-21">20-21</option>
+                <option value="22-23">22-23</option>
+                <option value="23+">23+</option>
+            </select><br><br>
+
+            <label for="course">Course:</label>
+            <select id="course" name="course">
+                <option value="IT">BSIT</option>
+                <option value="CS">BSCS</option>
+                <option value="MEDBIO">MEDBIO</option>
+                <option value="EEE">BSEE</option>
+                <option value="BA">BSBA</option>
+            </select><br><br>
+        
+            <label for="vehicle">Vehicle use: </label>
+            <label for="car">Car</label>
+            <input type="checkbox" id="car" name="vehicle" value="Car">
+            <label for="motorcycle">Motorcycle</label>
+            <input type="checkbox" id="motorcycle" name="vehicle" value="Motorcycle">
+            <label for="bicycle">Bicycle</label>
+            <input type="checkbox" id="bicycle" name="vehicle" value="Bicycle">
+            <label for="e-bike">E-bike</label>
+            <input type="checkbox" id="e-bike" name="vehicle" value="E-bike">
+            <br><br>
+
+            <label for="rating">Rate traffic inside DLSU-D: (1 worst - 5 best) </label><br>
+            <input type="radio" id="1" name="rating" value="1">
+            <label for="1">1</label>
+            <input type="radio" id="2" name="rating" value="2">
+            <label for="2">2</label>
+            <input type="radio" id="3" name="rating" value="3">
+            <label for="3">3</label>
+            <input type="radio" id="4" name="rating" value="4">
+            <label for="4">4</label>
+            <input type="radio" id="5" name="rating" value="5">
+            <label for="5">5</label><br><br>
+
+            <label for="comments">Comments:</label><br>
+            <textarea id="comments" name="comments" rows="4" cols="50"></textarea><br><br>  
+            
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+    </div>
+
+</body>
+</html>
